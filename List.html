@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lists in HTML</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      margin: 24px;
+      color: #000;
+      background: #fff;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: #0645ad;
+      text-decoration: underline;
+      font-size: 13px;
+    }
+
+    ul, ol {
+      margin-top: 6px;
+      margin-bottom: 6px;
+      padding-left: 40px;
+      line-height: 1.1;
+    }
+
+    .example {
+      margin: 10px 0 20px 0;
+    }
+
+    .bottom-link {
+      margin-top: 10px;
+      display: inline-block;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Lists in HTML</h1>
+
+    <p><a href="javascript:history.back()">Go Back</a></p>
+
+    <div class="example">
+      <ol type="a" reversed>
+        <li>Sample</li>
+        <li>Sample</li>
+        <li>Sample</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <ol type="1" reversed start="3">
+        <li>sample</li>
+        <li>sample</li>
+        <li>sample</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <ol>
+        <li>1. sample</li>
+        <li>0. sample</li>
+        <li>-1. sample</li>
+        <li>-2. sample</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <ul>
+        <li>sample</li>
+        <li>sample</li>
+        <li>sample</li>
+        <li>sample</li>
+        <li>sample</li>
+      </ul>
+    </div>
+
+    <div class="example">
+      <ol>
+        <li>First
+          <ul>
+            <li>sub-sample 1</li>
+            <li>sub-sample 2</li>
+            <li>sub-sample 3</li>
+          </ul>
+        </li>
+        <li>Second</li>
+        <li>Third</li>
+      </ol>
+    </div>
+
+    <p class="bottom-link"><a href="nestedlist.html">Nested List</a></p>
+
+  </div>
+</body>
+</html>

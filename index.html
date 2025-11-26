@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My HTML Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            background-color: #fff; 
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #555;
+            margin: 0 20px;
+            padding: 8px 15px;
+        }
+
+        .content-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .welcome-section {
+            text-align: center;
+            padding: 30px 20px 10px;
+        }
+
+        .welcome-section h1 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .welcome-section p {
+            color: #777;
+            font-style: italic;
+            margin-top: 0;
+        }
+
+        .hero-image-container {
+            width: 40%;
+            text-align: right;
+        }
+
+        .hero-image {
+            width: 80%; 
+            height: auto;
+            max-width: 300px;
+            background-color: rgba(255, 255, 255, 0.2); 
+            display: block;
+            margin: 0 20px 40px;
+        }
+
+        .introduction-section {
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            margin: 0 20px 40px;
+            border-radius: 8px;
+        }
+        
+        .introduction-section h2 {
+            text-align: center;
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .introduction-text {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: #666;
+            padding: 0 20px;
+        }
+
+        .tech-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px 20px; /* Vertical and horizontal gap */
+            padding: 20px 0;
+        }
+
+        .tech-item {
+            width: 150px;
+            text-align: center;
+        }
+
+        .tech-logo {
+            width: 100%;
+            height: 80px;
+            object-fit: contain;
+            background-color: #e9e9e9; 
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            .hero-banner {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-text {
+                max-width: 100%;
+                margin-bottom: 20px;
+            }
+            .hero-image-container {
+                width: 100%;
+                text-align: center;
+            }
+            .hero-image {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="form.html">Form</a>
+        <a href="Table.html">Table</a>
+        <a href="List.html">List</a>
+        <a href="video.html">VideoContent</a>
+    </nav>
+
+    <div class="content-container">
+
+        <header class="welcome-section">
+            <h1>Welcome to My HTML Project</h1>
+            <p>This Is My First HTML Project...</p>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-image">
+                <p><img src="intro.png" style="font-size: 0.8em; color: #555;"></p>
+            </div>
+
+        </section>
+        <section class="introduction-section">
+            <h2>Introduction</h2>
+            <div class="introduction-text">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+
+            <div class="tech-grid">
+                
+                <div class="tech-item">
+                    <img src="html,css,js.png" alt="HTML CSS JS Logos" class="tech-logo">
+                    <p>HTML,CSS,JS</p>
+                    </div>
+                
+                <div class="tech-item">
+                    <img src="react.png" alt="React Logo" class="tech-logo">
+                    <p>React</p>
+                </div>
+                
+                <div class="tech-item">
+                    <img src="node.png" alt="Node.js Logo" class="tech-logo">
+                    <p>node</p>
+                </div>
+
+                <div class="tech-item">
+                    <img src="mongodb.png" alt="MongoDB Logo" class="tech-logo">
+                    <p>mongoDB.</p>
+                </div>
+                
+                <div class="tech-item">
+                    <img src="gitandgithub.png" alt="Git and GitHub Logos" class="tech-logo">
+                    <p>Git and GitHub</p>
+                </div>
+
+                <div class="tech-item">
+                    <img src="netlify.png" alt="Netlify Logo" class="tech-logo">
+                    <p>netlify</p>
+                </div>
+            </div>
+        </section>
+
+    </div> <footer class="footer">
+        <p>© 2024 MyHTML Project. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

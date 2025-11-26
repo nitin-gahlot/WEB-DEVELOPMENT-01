@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Lists in HTML</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      margin: 24px;
+      color: #000;
+      background-color: #fff;
+    }
+    a {
+      color: #0645ad;
+      text-decoration: underline;
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    ul, ol {
+      margin-top: 6px;
+      margin-bottom: 6px;
+      padding-left: 40px;
+      line-height: 1.1;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html">Go Back to Main Page</a>
+
+  <h1>Lists in HTML</h1>
+
+  <!-- Uppercase alphabetic ordered list -->
+  <ol type="A">
+    <li>sample</li>
+    <li>sample</li>
+    <li>sample
+      <!-- Nested Roman numeral list -->
+      <ol type="I">
+        <li>sample</li>
+        <li>sample
+          <!-- Nested lowercase Roman list -->
+          <ol type="i">
+            <li>sample</li>
+            <li>sample</li>
+            <li>sample</li>
+          </ol>
+        </li>
+        <li>sample</li>
+      </ol>
+    </li>
+  </ol>
+
+  <!-- Numeric ordered list -->
+  <ol type="1">
+    <li>sample</li>
+    <li>sample</li>
+    <li>sample
+      <!-- Nested unordered list -->
+      <ul>
+        <li>sample</li>
+        <li>sample</li>
+        <li>sample</li>
+      </ul>
+    </li>
+  </ol>
+
+</body>
+</html>
